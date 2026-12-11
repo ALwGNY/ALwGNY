@@ -1,27 +1,17 @@
-### Hey 👋
+# Salut, moi c'est Alexis 👋
 
-# Bienvenue sur mon profil GitHub !
+Développeur full-stack (titre Concepteur Développeur d'Applications, bac+3/4), avec une formation initiale en électricité. Je me forme aujourd'hui à **l'administration systèmes et réseaux**, avec pour objectif d'évoluer vers la cybersécurité.
 
-## Qui suis-je ?
+## 🔧 En ce moment
+- Préparation au CCNA (cours de Jeremy's IT Lab) : modèles OSI et TCP/IP, Ethernet, commutation, ARP
+- Dans mon dépôt [homelab](https://github.com/ALwGNY/homelab), je documente mon évolution au jour le jour, avec pour objectif de créer mon propre homelab.
+- Linux au quotidien (CachyOS), virtualisation KVM/QEMU
 
-Je m'appelle Alexis, j'ai 22 ans et je suis à la recherche d'une alternance en tant que développeur Full Stack.
+## 💻 Mon parcours de développeur
+- TypeScript, React / React Native, Node.js, Express, GraphQL, PostgreSQL
+- Docker, CI/CD (GitHub Actions), tests (Jest, Vitest)
 
-## Skills
+## 📫 Contact
+- E-mail : alexisgournay@proton.me
 
-En tant que développeur Frontend, je maîtrise les technologies suivantes :
-- HTML5
-- CSS3 (SASS/SCSS)
-- JavaScript (ES6+)
-- React.JS
-
-Je suis actuellement en train de me former en autodidacte sur le Back End pour me preparer au mieux pour l'alternance.
-Pour cela je vois les bases de mongo DB comme base de données et NodeJS. 
-
-## Contact
-
-Si vous êtes intéressé par mon profil ou si vous avez des opportunités d'alternance à me proposer, vous pouvez me contacter par :
-- Email : alexisgournay10@gmail.com
-- LinkedIn : https://www.linkedin.com/in/alexis-g-6489a91b4/?trk=public-profile-join-page
-
-Je suis actuellement ouvert à des opportunités d'alternance et je serais ravi d'échanger avec vous !
-
+📍 Boulogne-sur-Mer
