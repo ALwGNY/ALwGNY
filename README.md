@@ -6,7 +6,7 @@ Développeur full-stack (titre Concepteur Développeur d'Applications, bac+3/4),
 - Préparation au CCNA (cours de Jeremy's IT Lab) : modèles OSI et TCP/IP, Ethernet, commutation, ARP
 - Dans mon dépôt [homelab](https://github.com/ALwGNY/homelab), je documente mon évolution au jour le jour.
 
-## 💻 Mes skils de développeur
+## 💻 Mes skills de développeur
 - TypeScript, React / React Native, Node.js, Express, GraphQL, PostgreSQL
 - Docker, CI/CD (GitHub Actions), tests (Jest, Vitest)
 
